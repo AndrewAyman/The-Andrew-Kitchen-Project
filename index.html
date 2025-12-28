@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Andrew Kitchen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body id="top" class="scroll-smooth font-sans">
+
+ <input type="checkbox" id="darkToggle" class="peer hidden">
+ <div class="bg-gray-50 text-gray-800
+            peer-checked:bg-gray-900
+            peer-checked:text-gray-100
+            transition-colors duration-300">
+    
+<section class="relative h-screen bg-[url('imgs/hero_section_img.jpg')] bg-cover bg-center peer-checked:text-black">
+  <div class="absolute inset-0 bg-black/60"></div>
+
+ <nav class="fixed top-0 left-0 w-full z-50
+            bg-gradient-to-r from-slate-300 to-white backdrop-blur
+            peer-checked:bg-gray-900
+            transition-colors duration-300">
+
+  <div class="flex items-center justify-between px-10 py-5
+              text-black peer-checked:text-white">
+
+    <h1 class="text-xl font-semibold">
+      The Andrew Kitchen
+    </h1>
+    
+    <div class="flex items-center gap-6">
+
+      <ul class="flex items-center gap-8 text-sm">
+        <li><a href="index.html" class="hover:text-orange-500 px-4 py-2 text-sm font-medium transition duration-150 ease-in-out 
+           border-b-2 
+           border-orange-500 
+           hover:border-orange-500">Home</a></li>
+        <li><a href="#menu" class="hover:text-orange-500 border-orange-500 
+           hover:border-orange-500">Menu</a></li>
+        <li><a href="about.html" class="hover:text-orange-500  border-orange-500 
+           hover:border-orange-500">About</a></li>
+        <li><a href="contact.html" class="hover:text-orange-500  border-orange-500 
+           hover:border-orange-500 ">Contact</a></li>
+      </ul>
+
+      <label for="darkToggle"
+        class="cursor-pointer text-lg
+               w-9 h-9 flex items-center justify-center
+               rounded-full border
+               hover:bg-gray-200
+               peer-checked:hover:bg-gray-700
+               transition">
+        🌙
+      </label>
+
+    </div>
+  </div>
+</nav>
+
+  <div class="relative z-10 h-full flex flex-col justify-center items-center text-center text-white px-6">
+    <h2 class="text-5xl font-bold mb-6">The Andrew Kitchen</h2>
+    <p class="max-w-3xl text-lg leading-relaxed mb-8">
+     Where fresh ingredients, refined taste, <br>
+     and a serene rooftop atmosphere come together.
+    </p>
+
+    <div class="flex gap-4">
+      <a href="#menu"><button class="px-6 py-3 border border-white rounded hover:bg-white hover:text-black transition">
+        View Menu
+      </button></a>
+      <a href="contact.html"><button class="px-6 py-3 border border-white rounded hover:bg-white hover:text-black transition">
+        Contact Us
+      </button></a>
+    </div>
+  </div>
+</section>
+
+<section class="py-20 bg-gray-50 ">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 cursor-pointer">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center peer-checked:bg-gray-800 ">
+        <div class="text-4xl mb-4">🍽️</div>
+        <h3 class="font-semibold text-lg mb-2 peer-checked:text-black">Fine Dining</h3>
+        <p class="text-sm text-gray-600 peer-checked:text-gray-300">Luxury dining experience with premium dishes.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center">
+        <div class="text-4xl mb-4">🥗</div>
+        <h3 class="font-semibold text-lg mb-2">Fresh Ingredients</h3>
+        <p class="text-sm text-gray-600">Seasonal and organic ingredients only.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center">
+        <div class="text-4xl mb-4">🥤</div>
+        <h3 class="font-semibold text-lg mb-2">Drink Selection</h3>
+        <p class="text-sm text-gray-600">Fresh Drinks and Soft Drinks</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center">
+        <div class="text-4xl mb-4">🌿</div>
+        <h3 class="font-semibold text-lg mb-2">Rooftop View</h3>
+        <p class="text-sm text-gray-600">Panoramic city views with greenery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-20" >
+  <div class="max-w-7xl mx-auto px-6" id="menu">
+    <h2 class="text-3xl font-bold text-center mb-4">Our Menu</h2>
+    <p class="text-center text-gray-600 mb-10">
+      Carefully crafted dishes using seasonal ingredients and culinary expertise
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden ">
+        <img src="/imgs/burger_JPEG.jpg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2 ">
+            <h3 class="font-semibold">Burger</h3>
+            <span class="font-bold">$8.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Juicy beef burger served in a fresh bun.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/fried_chicken_JPEG.jpg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Fried Chicken</h3>
+            <span class="font-bold">$7.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Crispy fried chicken with golden coating.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/hawawshi_JPEG.jpeg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Hawawshi</h3>
+            <span class="font-bold">$6.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Spiced minced meat baked inside crispy bread.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/kodta.jpg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Kofta</h3>
+            <span class="font-bold">$9.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Grilled minced meat kofta with rich flavor.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/Macarona-Bil-Bechamel.jpeg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Macarona Bechamel</h3>
+            <span class="font-bold">$8.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+           Baked pasta layered with meat and creamy béchamel sauce.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/bamia_meat_JPEG.jpeg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Meat Bamia</h3>
+            <span class="font-bold">11.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Tender meat cooked with okra in tomato sauce.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/mloukhiye_JPEG.jpg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Molokhya</h3>
+            <span class="font-bold">$3.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Traditional molokhya soup with rich garlic flavor.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/shawerma_AViF.avif" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Shawerma</h3>
+            <span class="font-bold">$7.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Marinated meat slices roasted to perfection.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="/imgs/macaroni_baneh_JPRG.jpeg" class="w-full h-48 object-cover" />
+        <div class="p-5">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="font-semibold">Macaroni Baneh</h3>
+            <span class="font-bold">$7.99</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">
+            Breaded fried chicken served with pasta.
+          </p>
+          <a href="#" class="text-sm text-orange-500 font-medium">+ Add to Order</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="bg-gradient-to-r from-slate-100 to-white border-t">
+  <div class="max-w-7xl mx-auto p-8 text-sm">
+
+    <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-sm">
+   
+      <div class="text-orange-500 font-semibold">
+        The Andrew Kitchen
+      </div>
+    
+      <div class="flex gap-6">
+        <a href="index.html" class="text-orange-500 hover:underline">
+          Home
+        </a>
+        <a href="#menu" class="text-orange-500 hover:underline">
+          Menu
+        </a>
+        <a href="about.html" class="text-orange-500 hover:underline">
+          About
+        </a>
+        <a href="contact.html" class="text-orange-500 hover:underline">
+          Contact
+        </a>
+      </div>
+     
+      <div class="flex gap-4">
+                  <a href="https://www.linkedin.com/in/andrew-ayman-0114451a7/" class="text-orange-500 hover:underline">LinkedIn</a>
+
+        <a href="#" class="text-orange-500 hover:underline">
+          Instagram
+        </a>
+        <a href="#" class="text-orange-500 hover:underline">
+          Facebook
+        </a>
+      </div>
+
+    </div>
+</div>
+<hr>
+    <div class="p-4 align-middle justify-center items-center text-center text-sm text-orange-500 font-bold">
+      © 2025 The Andrew Kitchen. All Rights Reserved.
+    </div>
+</footer>
+
+<a href="#top">
+  <img
+    src="/imgs/aror-removebg-preview.png"
+    class="fixed bottom-6 right-6 w-12 cursor-pointer 
+           hover:scale-110 transition animate-bounce"
+    alt="Back to top"
+  />
+</a>
+ </div>
+</body>
+</html>
